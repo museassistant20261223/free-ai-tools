@@ -1,1 +1,1 @@
-# free-ai-tools
+# Free AI Tools by Muse
